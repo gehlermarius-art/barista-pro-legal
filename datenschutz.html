@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Datenschutzerklärung – BaristaPro</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0f0f0f;
+            color: #e0e0e0;
+            line-height: 1.7;
+            padding: 0 16px;
+        }
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 48px 0 80px;
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: 800;
+            color: #E8845C;
+            margin-bottom: 40px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logo::before { content: "☕"; }
+        h1 {
+            font-size: 32px;
+            font-weight: 800;
+            color: #ffffff;
+            margin-bottom: 8px;
+        }
+        .updated {
+            font-size: 13px;
+            color: #666;
+            margin-bottom: 40px;
+        }
+        h2 {
+            font-size: 18px;
+            font-weight: 700;
+            color: #ffffff;
+            margin-top: 40px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid #1e1e1e;
+        }
+        h3 {
+            font-size: 15px;
+            font-weight: 600;
+            color: #cccccc;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p { margin-bottom: 12px; color: #b0b0b0; }
+        ul {
+            margin: 8px 0 12px 20px;
+            color: #b0b0b0;
+        }
+        li { margin-bottom: 6px; }
+        a { color: #E8845C; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #252525;
+            border-radius: 16px;
+            padding: 20px 24px;
+            margin: 16px 0;
+        }
+        .card p { margin: 0; }
+        .tag {
+            display: inline-block;
+            background: #E8845C22;
+            color: #E8845C;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 3px 8px;
+            border-radius: 6px;
+            margin-bottom: 8px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        footer {
+            margin-top: 60px;
+            padding-top: 24px;
+            border-top: 1px solid #1e1e1e;
+            font-size: 13px;
+            color: #444;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <div class="logo">BaristaPro</div>
+
+    <h1>Datenschutzerklärung</h1>
+    <p class="updated">Zuletzt aktualisiert: März 2025</p>
+
+    <!-- 1. Verantwortlicher -->
+    <h2>1. Verantwortlicher</h2>
+    <div class="card">
+        <p><strong style="color:#fff">Marius Gehler</strong><br>
+        E-Mail: <a href="mailto:support@barista-pro.app">support@barista-pro.app</a></p>
+    </div>
+
+    <!-- 2. Überblick -->
+    <h2>2. Welche Daten wir erheben</h2>
+    <p>BaristaPro erhebt nur die Daten, die für den Betrieb der App notwendig sind:</p>
+
+    <h3>2.1 Kontodaten</h3>
+    <ul>
+        <li>E-Mail-Adresse (bei Registrierung mit E-Mail oder Google)</li>
+        <li>Anzeigename (von dir gewählt oder aus Google-Konto)</li>
+        <li>Profilbild (optional, von dir hochgeladen)</li>
+        <li>Anonyme Nutzer-ID (bei anonymer Nutzung ohne Registrierung)</li>
+    </ul>
+
+    <h3>2.2 Nutzungsdaten</h3>
+    <ul>
+        <li>Espresso-Logbuch-Einträge (Notizen, Bewertungen, Parameter)</li>
+        <li>Gespeicherte Favoriten (Rezepte)</li>
+        <li>Nutzung der Dialing-In Tools und Rechner</li>
+    </ul>
+
+    <h3>2.3 KI-Analyse (Latte Art)</h3>
+    <ul>
+        <li>Fotos, die du zur KI-Analyse hochlädst, werden an die Google Gemini API übermittelt</li>
+        <li>Fotos werden <strong style="color:#fff">nicht dauerhaft gespeichert</strong> und nach der Analyse verworfen</li>
+    </ul>
+
+    <h3>2.4 Gerätedaten</h3>
+    <ul>
+        <li>Betriebssystem-Version, App-Version</li>
+        <li>Anonymisierte Nutzungsstatistiken (Firebase Analytics)</li>
+        <li>Absturzberichte (Firebase Crashlytics)</li>
+    </ul>
+
+    <!-- 3. Drittanbieter -->
+    <h2>3. Eingesetzte Dienste & Drittanbieter</h2>
+
+    <div class="card">
+        <div class="tag">Google / Firebase</div>
+        <p><strong style="color:#fff">Firebase Authentication</strong> – Anmeldung per E-Mail oder Google-Konto. Datenschutzerklärung: <a href="https://firebase.google.com/support/privacy" target="_blank">firebase.google.com/support/privacy</a></p>
+    </div>
+
+    <div class="card">
+        <div class="tag">Google / Firebase</div>
+        <p><strong style="color:#fff">Firebase Firestore</strong> – Speicherung deiner Logbuch-Einträge und App-Daten in der Cloud. Server in der EU (europe-west1).</p>
+    </div>
+
+    <div class="card">
+        <div class="tag">Google / Firebase</div>
+        <p><strong style="color:#fff">Firebase Storage</strong> – Speicherung deines Profilbilds. Das Bild ist nur für dich zugänglich.</p>
+    </div>
+
+    <div class="card">
+        <div class="tag">Google / Firebase</div>
+        <p><strong style="color:#fff">Firebase Analytics & Crashlytics</strong> – Anonymisierte Nutzungsanalyse und Absturzberichte zur Verbesserung der App. Es werden keine personenbezogenen Daten übermittelt.</p>
+    </div>
+
+    <div class="card">
+        <div class="tag">Google AI</div>
+        <p><strong style="color:#fff">Google Gemini API</strong> – Verarbeitung der Latte-Art-Fotos für die KI-Bewertung. Fotos werden nur für die Dauer der Analyse übermittelt und nicht gespeichert. Datenschutzerklärung: <a href="https://ai.google.dev/gemini-api/terms" target="_blank">ai.google.dev</a></p>
+    </div>
+
+    <div class="card">
+        <div class="tag">Google Play</div>
+        <p><strong style="color:#fff">Google Play Billing</strong> – Abwicklung von In-App-Käufen (Premium-Abo). Zahlungsdaten werden ausschließlich von Google verarbeitet. Datenschutzerklärung: <a href="https://policies.google.com/privacy" target="_blank">policies.google.com/privacy</a></p>
+    </div>
+
+    <!-- 4. Rechtsgrundlage -->
+    <h2>4. Rechtsgrundlage der Verarbeitung</h2>
+    <p>Die Verarbeitung deiner personenbezogenen Daten erfolgt auf Basis von:</p>
+    <ul>
+        <li><strong style="color:#fff">Art. 6 Abs. 1 lit. b DSGVO</strong> – Vertragserfüllung (Bereitstellung der App-Funktionen)</li>
+        <li><strong style="color:#fff">Art. 6 Abs. 1 lit. f DSGVO</strong> – Berechtigte Interessen (Absturzerkennung, App-Verbesserung)</li>
+        <li><strong style="color:#fff">Art. 6 Abs. 1 lit. a DSGVO</strong> – Einwilligung (z. B. optionales Profilbild)</li>
+    </ul>
+
+    <!-- 5. Speicherdauer -->
+    <h2>5. Speicherdauer</h2>
+    <ul>
+        <li>Kontodaten: Bis zur Löschung des Accounts</li>
+        <li>Logbuch-Einträge: Bis zur Löschung des Accounts oder manuellen Entfernung</li>
+        <li>Profilbild: Bis zur Änderung oder Löschung des Accounts</li>
+        <li>Analytics-Daten: Anonymisiert, max. 14 Monate (Firebase-Standard)</li>
+        <li>KI-Analyse-Fotos: Sofortige Löschung nach Analyse</li>
+    </ul>
+
+    <!-- 6. Deine Rechte -->
+    <h2>6. Deine Rechte (DSGVO)</h2>
+    <p>Du hast das Recht auf:</p>
+    <ul>
+        <li><strong style="color:#fff">Auskunft</strong> – welche Daten wir über dich gespeichert haben</li>
+        <li><strong style="color:#fff">Berichtigung</strong> – Korrektur unrichtiger Daten (z. B. über die Profilbearbeitung in der App)</li>
+        <li><strong style="color:#fff">Löschung</strong> – deinen Account kannst du direkt in der App unter Profil → „Account löschen" entfernen</li>
+        <li><strong style="color:#fff">Datenübertragbarkeit</strong> – Anfrage per E-Mail an <a href="mailto:support@barista-pro.app">support@barista-pro.app</a></li>
+        <li><strong style="color:#fff">Beschwerde</strong> – bei der zuständigen Datenschutzbehörde (z. B. LfDI deines Bundeslandes)</li>
+    </ul>
+
+    <!-- 7. Datensicherheit -->
+    <h2>7. Datensicherheit</h2>
+    <p>Alle Daten werden verschlüsselt übertragen (HTTPS/TLS). Firebase-Datenbanken sind durch Firebase Security Rules geschützt – jeder Nutzer kann nur auf seine eigenen Daten zugreifen.</p>
+
+    <!-- 8. Änderungen -->
+    <h2>8. Änderungen dieser Erklärung</h2>
+    <p>Wir behalten uns vor, diese Datenschutzerklärung bei Bedarf zu aktualisieren. Die jeweils aktuelle Version ist stets unter dieser URL abrufbar. Bei wesentlichen Änderungen informieren wir dich über die App.</p>
+
+    <!-- 9. Kontakt -->
+    <h2>9. Kontakt</h2>
+    <p>Bei Fragen zum Datenschutz erreichst du uns unter:<br>
+    <a href="mailto:support@barista-pro.app">support@barista-pro.app</a></p>
+
+    <footer>
+        © 2025 BaristaPro · <a href="agb.html">Nutzungsbedingungen</a>
+    </footer>
+
+</div>
+</body>
+</html>
